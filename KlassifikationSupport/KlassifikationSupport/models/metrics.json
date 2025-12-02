@@ -1,0 +1,280 @@
+{
+  "vectorizer_type": "tfidf",
+  "model_type": "linearsvc",
+  "embedding_model": null,
+  "include_priority": true,
+  "n_samples": 29651,
+  "n_categories": 10,
+  "categories": [
+    "Billing and Payments",
+    "Customer Service",
+    "General Inquiry",
+    "Human Resources",
+    "IT Support",
+    "Product Support",
+    "Returns and Exchanges",
+    "Sales and Pre-Sales",
+    "Service Outages and Maintenance",
+    "Technical Support"
+  ],
+  "priority_labels": [
+    "high",
+    "low",
+    "medium"
+  ],
+  "metrics": {
+    "category": {
+      "classification_report": {
+        "Billing and Payments": {
+          "precision": 0.8371278458844134,
+          "recall": 0.7927031509121062,
+          "f1-score": 0.8143100511073254,
+          "support": 603.0
+        },
+        "Customer Service": {
+          "precision": 0.493006993006993,
+          "recall": 0.47157190635451507,
+          "f1-score": 0.48205128205128206,
+          "support": 897.0
+        },
+        "General Inquiry": {
+          "precision": 0.8571428571428571,
+          "recall": 0.35714285714285715,
+          "f1-score": 0.5042016806722689,
+          "support": 84.0
+        },
+        "Human Resources": {
+          "precision": 0.8392857142857143,
+          "recall": 0.41228070175438597,
+          "f1-score": 0.5529411764705883,
+          "support": 114.0
+        },
+        "IT Support": {
+          "precision": 0.5044883303411131,
+          "recall": 0.4014285714285714,
+          "f1-score": 0.44709626093874305,
+          "support": 700.0
+        },
+        "Product Support": {
+          "precision": 0.4901287553648069,
+          "recall": 0.5153429602888087,
+          "f1-score": 0.5024197096348438,
+          "support": 1108.0
+        },
+        "Returns and Exchanges": {
+          "precision": 0.6089108910891089,
+          "recall": 0.4197952218430034,
+          "f1-score": 0.49696969696969695,
+          "support": 293.0
+        },
+        "Sales and Pre-Sales": {
+          "precision": 0.5859375,
+          "recall": 0.423728813559322,
+          "f1-score": 0.4918032786885246,
+          "support": 177.0
+        },
+        "Service Outages and Maintenance": {
+          "precision": 0.7760416666666666,
+          "recall": 0.645021645021645,
+          "f1-score": 0.7044917257683215,
+          "support": 231.0
+        },
+        "Technical Support": {
+          "precision": 0.5509921550530688,
+          "recall": 0.6925754060324826,
+          "f1-score": 0.6137239784117193,
+          "support": 1724.0
+        },
+        "accuracy": 0.5683695835440904,
+        "macro avg": {
+          "precision": 0.6543062708834743,
+          "recall": 0.5131591234337698,
+          "f1-score": 0.5610008840713314,
+          "support": 5931.0
+        },
+        "weighted avg": {
+          "precision": 0.5770015775261726,
+          "recall": 0.5683695835440904,
+          "f1-score": 0.5651533714413486,
+          "support": 5931.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          478,
+          31,
+          0,
+          0,
+          17,
+          28,
+          4,
+          2,
+          1,
+          42
+        ],
+        [
+          24,
+          423,
+          2,
+          2,
+          49,
+          150,
+          21,
+          15,
+          2,
+          209
+        ],
+        [
+          3,
+          17,
+          30,
+          0,
+          3,
+          11,
+          0,
+          1,
+          1,
+          18
+        ],
+        [
+          3,
+          7,
+          1,
+          47,
+          9,
+          15,
+          4,
+          2,
+          2,
+          24
+        ],
+        [
+          6,
+          71,
+          0,
+          0,
+          281,
+          74,
+          6,
+          3,
+          10,
+          249
+        ],
+        [
+          20,
+          100,
+          1,
+          3,
+          64,
+          571,
+          22,
+          18,
+          8,
+          301
+        ],
+        [
+          10,
+          37,
+          0,
+          0,
+          14,
+          48,
+          123,
+          4,
+          0,
+          57
+        ],
+        [
+          2,
+          34,
+          0,
+          0,
+          5,
+          24,
+          4,
+          75,
+          1,
+          32
+        ],
+        [
+          1,
+          13,
+          0,
+          0,
+          7,
+          18,
+          2,
+          0,
+          149,
+          41
+        ],
+        [
+          24,
+          125,
+          1,
+          4,
+          108,
+          226,
+          16,
+          8,
+          18,
+          1194
+        ]
+      ],
+      "f1_macro": 0.5610008840713314
+    },
+    "priority": {
+      "classification_report": {
+        "high": {
+          "precision": 0.6069485140226036,
+          "recall": 0.6376429199648197,
+          "f1-score": 0.6219172206733863,
+          "support": 2274.0
+        },
+        "low": {
+          "precision": 0.5459770114942529,
+          "recall": 0.39353769676884837,
+          "f1-score": 0.45739046701974,
+          "support": 1207.0
+        },
+        "medium": {
+          "precision": 0.5830838323353293,
+          "recall": 0.6359183673469387,
+          "f1-score": 0.608356110894182,
+          "support": 2450.0
+        },
+        "accuracy": 0.5872534142640364,
+        "macro avg": {
+          "precision": 0.5786697859507286,
+          "recall": 0.5556996613602023,
+          "f1-score": 0.5625545995291027,
+          "support": 5931.0
+        },
+        "weighted avg": {
+          "precision": 0.5846822733067815,
+          "recall": 0.5872534142640364,
+          "f1-score": 0.5828330003700645,
+          "support": 5931.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1450,
+          156,
+          668
+        ],
+        [
+          286,
+          475,
+          446
+        ],
+        [
+          653,
+          239,
+          1558
+        ]
+      ],
+      "f1_macro": 0.5625545995291027
+    }
+  }
+}
